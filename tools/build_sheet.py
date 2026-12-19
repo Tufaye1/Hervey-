@@ -233,8 +233,6 @@ def main():
     wb.move_sheet("Summary", offset=-2)
     wb.save(OUT_DIR / "TRUMAN_Customer_Acquisition_Engine.xlsx")
     print(f"leads={len(out)} top20={len(top)}")
-    for r in out[:40]:
-        print(r["Lead ID"], r["Lead score"], r["Priority"], "|", r["Company name"], "|", r["Country"], "|", r["Segment"], "|", r["Decision-maker name"])
 
 
 def write_table(ws, cols, rows):

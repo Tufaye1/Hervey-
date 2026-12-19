@@ -13,25 +13,25 @@ The spreadsheet ranks by the 100-point score. I re-ranked the top 20 by adding t
 | # | Lead ID | Company | Contact | Country | Score | Offer | Est. value |
 |---|---|---|---|---|---|---|---|
 | 1 | TR-001 | Wiki Education | Colleen McCoy, Communications and Outreach Manager | USA | 91 | Brand identity / rebrand project (custom scope) | $80,000 |
-| 2 | TR-002 | 16VC Studio | Studio/partnerships lead | Not confirmed | 82 | Referral/Channel Partnership | $24,000 |
+| 2 | TR-002 | 16VC Studio | Sridhar Arunagiri, 16VC | Not confirmed | 82 | Referral/Channel Partnership | $24,000 |
 | 3 | TR-008 | Citizens of Soil | Sarah Vachon, Co-founder & CEO | UK (launching US) | 71 | Startup Growth Sprint | $18,000 |
-| 4 | TR-021 | adyn | Dr. Elizabeth Ruzzo, Founder | USA (Seattle) | 66 | Paid Media & Growth Audit | $18,000 |
+| 4 | TR-022 | adyn | Dr. Elizabeth Ruzzo, Founder | USA (Seattle) | 66 | Paid Media & Growth Audit | $18,000 |
 | 5 | TR-015 | telli | Finn zur Mühlen, Co-founder & CEO | Germany (Berlin) | 69 | Fractional Growth Team | $24,000 |
 | 6 | TR-013 | Coreli | Thomas Berolzheimer (co-founder; publicly said he's committing fully to Coreli) / Chloé Watts (co-founder) | Not verified (role is remote, anywhere) | 69 | Fractional Growth Team | $18,000 |
 | 7 | TR-003 | Block LLP | Alex Safarian, Co-founder & Managing Partner | USA (Burbank, California) | 75 | AI Automation Sprint | $18,000 |
-| 8 | TR-032 | Something & Nothing | Oliver (Olly) Dixon, Co-founder & CEO; Rupert Pugsley, co-founder | UK (US is largest market) | 64 | Fractional Growth Team | $24,000 |
+| 8 | TR-034 | Something & Nothing | Oliver (Olly) Dixon, Co-founder & CEO; Rupert Pugsley, co-founder | UK (US is largest market) | 64 | Fractional Growth Team | $24,000 |
 | 9 | TR-014 | Zealous Agency | Ben Greensmith | United Kingdom (Leeds) | 69 | White-label Partnership | $15,000 |
-| 10 | TR-035 | AÏZA (Amaani) | Shubham Poddar, Founder & CEO | UAE (Dubai) | 62 | Startup Growth Sprint | $18,000 |
+| 10 | TR-037 | AÏZA (Amaani) | Shubham Poddar, Founder & CEO | UAE (Dubai) | 62 | Startup Growth Sprint | $18,000 |
 | 11 | TR-018 | BLD BRO | Tariq Kazemi, Co-founder & CEO; Ben Saunders, Creative Director & Co-founder | UK (Birmingham) | 67 | Paid Media & Growth Audit | $12,000 |
 | 12 | TR-016 | Betterness | Demian Bellumio and Ari Katz, Co-founders & Co-CEOs | USA (Miami, FL) | 68 | Startup Growth Sprint | $18,000 |
-| 13 | TR-020 | Astral | Shivam Sharma, Co-founder & CEO; Fhad Sheikh, Co-founder & CPO | USA | 66 | Paid Media & Growth Audit | $18,000 |
-| 14 | TR-038 | Pammys (DIESEO GmbH) | Eugen Nowosselski and Fatbardh Pakashtica, Co-founders & Managing Directors | Germany (Kiel), launching USA | 62 | Website Conversion Sprint | $12,000 |
-| 15 | TR-027 | Wayline | Jason Okra and Eric Rowell, Co-founders | USA (San Francisco / remote) | 65 | Product Design Sprint | $12,000 |
-| 16 | TR-024 | Treewalk (Treewalk Consulting Inc.) | Alexander McAulay, Founder | Canada (Vancouver, BC – 333 Terminal Ave) | 65 | AI Automation Sprint | $15,000 |
+| 13 | TR-021 | Astral | Shivam Sharma, Co-founder & CEO; Fhad Sheikh, Co-founder & CPO | USA | 66 | Paid Media & Growth Audit | $18,000 |
+| 14 | TR-040 | Pammys (DIESEO GmbH) | Eugen Nowosselski and Fatbardh Pakashtica, Co-founders & Managing Directors | Germany (Kiel), launching USA | 62 | Website Conversion Sprint | $12,000 |
+| 15 | TR-028 | Wayline | Jason Okra and Eric Rowell, Co-founders | USA (San Francisco / remote) | 65 | Product Design Sprint | $12,000 |
+| 16 | TR-025 | Treewalk (Treewalk Consulting Inc.) | Alexander McAulay, Founder | Canada (Vancouver, BC – 333 Terminal Ave) | 65 | AI Automation Sprint | $15,000 |
 | 17 | TR-005 | Minnesota Alliance of Local History Museums (MALHM) | Executive Director / RFP contact | USA | 73 | Product Design Sprint | $40,000 |
-| 18 | TR-022 | Cardboard | Saksham Aggarwal, CEO & Co-founder | Not verified (YC W26) | 65 | Product Design Sprint | $12,000 |
-| 19 | TR-037 | Morgan AI | Josh Abulafia and Elle Curran, Co-founders | Australia (reported as Hobart) | 62 | Product Design Sprint | $15,000 |
-| 20 | TR-030 | Dagne Dover | Melissa Mash, Co-founder & CEO; co-founders Deepa Gandhi and Jessy Dover | USA | 64 | Paid Media & Growth Audit | $15,000 |
+| 18 | TR-023 | Cardboard | Saksham Aggarwal, CEO & Co-founder | Not verified (YC W26) | 65 | Product Design Sprint | $12,000 |
+| 19 | TR-039 | Morgan AI | Josh Abulafia and Elle Curran, Co-founders | Australia (reported as Hobart) | 62 | Product Design Sprint | $15,000 |
+| 20 | TR-031 | Dagne Dover | Melissa Mash, Co-founder & CEO; co-founders Deepa Gandhi and Jessy Dover | USA | 64 | Paid Media & Growth Audit | $15,000 |
 
 Top-10 estimated deal value: **$257,000**. Top-20: **$426,000**. **[Guessing]**: these are list-price estimates. Expect to close a small fraction of them.
 
@@ -54,10 +54,10 @@ Top-10 estimated deal value: **$257,000**. Top-20: **$426,000**. **[Guessing]**:
 - **Why this company?** An open call for design and development agencies to deliver upcoming studio projects. Its service checklist (UI/UX, web, mobile, AI product, MVP, full-stack) matches TRUMAN's almost exactly.
 - **Why now?** The form is open now and costs nothing. Each referred project could be $12k+.
 - **What should we sell?** Delivery partner for MVP and product builds; design sprints.
-- **Who should we contact?** Studio/partnerships lead (not named in results). Apply via the public form.
+- **Who should we contact?** Sridhar Arunagiri, 16VC (named on 16VC's own Substack; title unverified). Apply via the public form first.
 - **How should we approach them?** Fill in the form today. Lead with the founder's track record (clearly labelled as prior employment) and two proof pieces. Channel: Application form: https://tally.so/r/RWPQev
 - **Estimated deal value:** $24,000 (first engagement, list price; **[Guessing]**)
-- **Immediate next action:** Submit the form on Sat 19 or Sun 20 Dec using the draft answers below. Attach 2 proof links once the website blockers are fixed.
+- **Immediate next action:** Submit the form on Sat 19 or Sun 20 Dec using the draft answers below. Attach 2 proof links once the website blockers are fixed. Then connect with Sridhar Arunagiri on LinkedIn with the note below.
 - **Evidence:** https://tally.so/r/RWPQev (signal date not visible)
 - **Score breakdown:** intent 27/30 / fit 19/20 / budget 10/20 / access 13/15 / timing 8/10 / partnership 5/5
 
@@ -67,13 +67,13 @@ Top-10 estimated deal value: **$257,000**. Top-20: **$426,000**. **[Guessing]**:
 - **Why now?** Round announced 9 Dec 2026. US launch plans get made in Q1, before agencies are hired.
 - **What should we sell?** Startup Growth Sprint (US launch pages + subscription funnel + 4-week paid test), then Fractional Growth Team.
 - **Who should we contact?** Sarah Vachon, Co-founder & CEO (name consistent across Dealroom/Retail Times/BusinessCloud coverage). LinkedIn not verified.
-- **How should we approach them?** Short email/LinkedIn note with a specific US-launch observation; offer the one-page US test plan (mini-audit #1) with no call required. Channel: LinkedIn (search by name + company) → company website contact. No public email verified.
+- **How should we approach them?** Short email/LinkedIn note with a specific US-launch observation; offer the one-page US test plan (mini-audit #1) with no call required. Channel: LinkedIn (search 'Sarah Fulton Vachon' / 'Sarah Vachon' + Citizens of Soil) → contact page on citizensofsoil.com (domain single-source; verify). No public email verified.
 - **Estimated deal value:** $18,000 (first engagement, list price; **[Guessing]**)
 - **Immediate next action:** Send LinkedIn connect + DM on Mon 21 Dec (UK afternoon). Prepare mini-audit #1 as a one-pager to send on reply.
 - **Evidence:** https://dealroom.co/news/180222-citizens-of-soil-raises-3m-to-fund-us-launch/ (signal date 2026-12-09)
 - **Score breakdown:** intent 18/30 / fit 18/20 / budget 13/20 / access 10/15 / timing 10/10 / partnership 2/5
 
-### 4. adyn  (TR-021, score 66, Nurture)
+### 4. adyn  (TR-022, score 66, Nurture)
 
 - **Why this company?** Seven-person DTC women's health company hiring its first performance marketer. That is exactly the founder's credential.
 - **Why now?** The role is open now (YC job listing). Until it's filled, paid acquisition has no owner.
@@ -121,7 +121,7 @@ Top-10 estimated deal value: **$257,000**. Top-20: **$426,000**. **[Guessing]**:
 - **Evidence:** https://apply.workable.com/block-llp/jobs/view/95B4CAF162 (signal date 2026-06-01)
 - **Score breakdown:** intent 26/30 / fit 18/20 / budget 16/20 / access 11/15 / timing 2/10 / partnership 2/5
 
-### 8. Something & Nothing  (TR-032, score 64, Nurture)
+### 8. Something & Nothing  (TR-034, score 64, Nurture)
 
 - **Why this company?** UK soda brand whose biggest market is the US (over 60% of sales per coverage), run by a US team of three on minimal marketing spend, with consumer marketing named first for the new $6.4M.
 - **Why now?** Raised Sept 2026 (older signal), but 2027 marketing plans are being set now.
@@ -145,7 +145,7 @@ Top-10 estimated deal value: **$257,000**. Top-20: **$426,000**. **[Guessing]**:
 - **Evidence:** https://www.itjobswatch.co.uk/jv/Zealous-Agency/Senior-Web-Developer-Job-Leeds-England-UK-50fq65 (signal date not visible)
 - **Score breakdown:** intent 20/30 / fit 18/20 / budget 11/20 / access 9/15 / timing 6/10 / partnership 5/5
 
-### 10. AÏZA (Amaani)  (TR-035, score 62, Nurture)
+### 10. AÏZA (Amaani)  (TR-037, score 62, Nurture)
 
 - **Why this company?** Dubai beauty brand with a $5M Series A (BECO Capital) to roll DTC out across the GCC: Saudi first, then Kuwait and Qatar. Revenue reportedly grew more than 9x year on year in H1 2026.
 - **Why now?** Multi-country rollout under way; Gulf decision-makers are less affected by the Christmas slowdown.
@@ -228,7 +228,7 @@ truman.tufayelhossain.com
 
 ### 2. 16VC Studio  (TR-002)
 
-**To:** Studio/partnerships lead (not named in results). Apply via the public form.  
+**To:** Sridhar Arunagiri, 16VC (named on 16VC's own Substack; title unverified). Apply via the public form first.  
 **Channel:** Application form: https://tally.so/r/RWPQev
 
 **Personalised opening line:** We'd like to join 16VC Studio's agency network as a remote design, build and growth partner.
@@ -284,7 +284,7 @@ truman.tufayelhossain.com
 ### 3. Citizens of Soil  (TR-008)
 
 **To:** Sarah Vachon, Co-founder & CEO (name consistent across Dealroom/Retail Times/BusinessCloud coverage). LinkedIn not verified.  
-**Channel:** LinkedIn (search by name + company) → company website contact. No public email verified.
+**Channel:** LinkedIn (search 'Sarah Fulton Vachon' / 'Sarah Vachon' + Citizens of Soil) → contact page on citizensofsoil.com (domain single-source; verify). No public email verified.
 
 **Personalised opening line:** Funding the US launch through the Olive Oil Club subscription, before retail, is a bold call, and it makes sense when more than half your organic traffic is already American.
 
@@ -340,7 +340,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** We'd run a 30-day US launch sprint: a US subscription landing page, market-level tracking, and a 4-week paid test on Meta and Google with stop-or-scale rules. You'd come out with a real US CAC and conversion benchmark before committing a bigger budget. If it works, we keep running it as your fractional growth team.
 
-### 4. adyn  (TR-021)
+### 4. adyn  (TR-022)
 
 **To:** Dr. Elizabeth Ruzzo, Founder (CB Insights lists her as founder; YC listing names her CEO). Company LinkedIn: linkedin.com/company/adyn  
 **Channel:** LinkedIn DM to Dr. Ruzzo first. careers@adyn.com appeared on the YC listing as the application address: if you use it, apply honestly as an agency alternative, don't spam it.
@@ -582,7 +582,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** We run 4–6 week automation sprints for service firms. For Block LLP we'd start with intake: answer and qualify new enquiries faster, log them cleanly and draft follow-ups for staff approval. Client data stays within your systems and every AI output gets human review. Then we move to records requests and client updates.
 
-### 8. Something & Nothing  (TR-032)
+### 8. Something & Nothing  (TR-034)
 
 **To:** Oliver (Olly) Dixon, Co-founder & CEO; Rupert Pugsley, co-founder  
 **Channel:** LinkedIn → company website contact. No public email verified.
@@ -702,7 +702,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** We're the team behind your team: builds, design and automation delivered under your brand, with a written non-solicit and a fixed quote within 48 hours. Start with one small paid project and decide from there.
 
-### 10. AÏZA (Amaani)  (TR-035)
+### 10. AÏZA (Amaani)  (TR-037)
 
 **To:** Shubham Poddar, Founder & CEO (Entrepreneur ME / Zawya)  
 **Channel:** LinkedIn → company site. No public email verified.
@@ -883,7 +883,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** A 30-day local launch sprint: neighbourhood landing pages, hyper-local paid, and tracking from ad to app to visit, so you know your cost per active member before opening the next location.
 
-### 13. Astral  (TR-020)
+### 13. Astral  (TR-021)
 
 **To:** Shivam Sharma, Co-founder & CEO; Fhad Sheikh, Co-founder & CPO (Unite.ai)  
 **Channel:** LinkedIn. No public email verified.
@@ -944,7 +944,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** A 7–10 day audit of your paid channels, tracking and trial-to-paid flow, then a 90-day plan ranked by impact. If useful, we run it with you as a fractional growth team.
 
-### 14. Pammys (DIESEO GmbH)  (TR-038)
+### 14. Pammys (DIESEO GmbH)  (TR-040)
 
 **To:** Eugen Nowosselski and Fatbardh Pakashtica, Co-founders & Managing Directors  
 **Channel:** LinkedIn → pammys.com contact.
@@ -1003,7 +1003,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** A 3–4 week sprint focused only on US storefront conversion: sizing, trust, shipping and returns messaging, and a testing plan, built in your existing stack.
 
-### 15. Wayline  (TR-027)
+### 15. Wayline  (TR-028)
 
 **To:** Jason Okra and Eric Rowell, Co-founders (who is CEO not confirmed)  
 **Channel:** YC company page / LinkedIn.
@@ -1062,7 +1062,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** We'd act as Wayline's design team on contract: product flows, the review UI for AI conversations, and the marketing site, at a fixed monthly cost with no hiring overhead.
 
-### 16. Treewalk (Treewalk Consulting Inc.)  (TR-024)
+### 16. Treewalk (Treewalk Consulting Inc.)  (TR-025)
 
 **To:** Alexander McAulay, Founder (single source: verify before using the name)  
 **Channel:** LinkedIn / firm website. Workable careers page.
@@ -1178,7 +1178,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** We'd redesign MNCollections around how people actually search a large shared catalogue (faceted search, better object pages, mobile), and make contribution easier for small member museums.
 
-### 18. Cardboard  (TR-022)
+### 18. Cardboard  (TR-023)
 
 **To:** Saksham Aggarwal, CEO & Co-founder (Product Hunt @saksham_aggarwal7); CTO Ishan Sharma  
 **Channel:** LinkedIn / Product Hunt / X.
@@ -1237,7 +1237,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** Two weeks, fixed price: a starter design system and redesigned core flows in Figma, handed to your engineers and your future founding designer.
 
-### 19. Morgan AI  (TR-037)
+### 19. Morgan AI  (TR-039)
 
 **To:** Josh Abulafia and Elle Curran, Co-founders (IT Brief). Verify the company name: related listings appear as CoLab / Lyyli AI.  
 **Channel:** LinkedIn.
@@ -1296,7 +1296,7 @@ truman.tufayelhossain.com
 
 **Discovery-call pitch (30 seconds):** A 3–4 week sprint on positioning, trust pages and the demo flow, so practitioners book demos instead of bouncing.
 
-### 20. Dagne Dover  (TR-030)
+### 20. Dagne Dover  (TR-031)
 
 **To:** Melissa Mash, Co-founder & CEO; co-founders Deepa Gandhi and Jessy Dover. A VP Marketing opening was seen on the careers site (date unknown).  
 **Channel:** LinkedIn → careers.dagnedover.com / site contact.
