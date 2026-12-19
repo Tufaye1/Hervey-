@@ -1,0 +1,128 @@
+{
+ "Wiki Education": {
+  "set": {
+   "title": "Communications and Outreach Manager (wikiedu.org staff page; named RFP contact per O'Dwyer's)",
+   "offer": "Brand identity / rebrand project (custom scope)",
+   "service": "Brand identity and creative direction; website rollout"
+  },
+  "note": "Verified 19 Dec: Colleen McCoy listed as Communications and Outreach Manager at https://wikiedu.org/blog/team-details/colleen-mccoy/. Full RFP (odwyerpr.com/members/rfps/Wiki-Education-RFP.pdf) is behind a paywall: obtain it directly."
+ },
+ "adyn": {
+  "note": "CB Insights lists Elizabeth Ruzzo as Founder (title CEO per YC). careers@ is an application inbox: prefer LinkedIn."
+ },
+ "telli": {
+  "note": "Built In: Berlin, ~17 employees; co-founders Finn (CEO), Philipp (COO), Seb (CTO). Funding figures conflict ($4.1M vs $15M seed)."
+ },
+ "Coreli": {
+  "note": "Thomas Berolzheimer publicly said (Substack note, Trade Offs newsletter) he is committing fully to Coreli. Verify listing still open."
+ },
+ "Maple": {
+  "drop": true
+ },
+ "City of Oxford, Mississippi": {
+  "score_delta": {
+   "access": -6
+  },
+  "set": {
+   "budget_confidence": "Low"
+  },
+  "note": "Head of Growth review: US municipal RFP. Likely needs US insurance/registration and may favour local vendors; questions were due 21 Dec. Low win probability for an offshore studio: bid only via a US partner."
+ },
+ "City of Newport News, Virginia": {
+  "score_delta": {
+   "access": -6
+  },
+  "note": "Head of Growth review: Virginia vendor registration likely required. Realistic only as a subcontractor to a registered prime."
+ },
+ "National Network to End Domestic Violence (NNEDV) - WomensLaw.org": {
+  "score_delta": {
+   "access": -7
+  },
+  "note": "Head of Growth review: reportedly limited to US-incorporated firms: subcontract route only."
+ },
+ "American Association of Veterinary State Boards (AAVSB)": {
+  "score_delta": {
+   "timing": -5,
+   "fit": -4
+  },
+  "note": "Head of Growth review: due 30 Dec (too soon to bid properly) and marketing-services/PR heavy."
+ },
+ "Housing Authority of the City of Los Angeles (HACLA)": {
+  "score_delta": {
+   "fit": -6
+  },
+  "note": "Head of Growth review: PR/communications-led scope; local procurement rules likely."
+ },
+ "City of Taunton, Massachusetts": {
+  "score_delta": {
+   "fit": -6
+  },
+  "note": "Head of Growth review: PR-led scope; local procurement likely."
+ },
+ "City of Vineland, New Jersey": {
+  "score_delta": {
+   "fit": -6
+  },
+  "note": "Head of Growth review: PR/constituent consulting scope; local procurement likely."
+ },
+ "Town of Del Norte, Colorado": {
+  "score_delta": {
+   "budget": -8
+  },
+  "note": "Head of Growth review: build budget below the $12k floor and deadline 28 Dec."
+ },
+ "Block LLP": {
+  "score_delta": {
+   "timing": -4
+  },
+  "note": "Head of Growth review: signal from June 2026: confirm the role/AI investment is still active before outreach."
+ },
+ "Red Blue Blur Ideas (RBBi)": {
+  "note": "SENSITIVE: co-founder/CTO death announcement seen (date unclear). Do not open with it; consider waiting."
+ },
+ "Waydev": {
+  "note": "Head of Growth review: listing says US citizen/visa only: pitch as agency engagement, expect resistance."
+ },
+ "Undisclosed 'growing agency' (Upwork client) – White-Label Claude Code AI Automation Developer": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed AI growth agency (Upwork client) – AI Automation Technical Implementation Partner": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed NYC affordable-housing property manager (Upwork client)": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed 300-unit property management portfolio (Upwork client)": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed UK accountancy practice (Upwork client)": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed CPA firm (Upwork client) – CCH Axcess automation": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ },
+ "Undisclosed Texas CPA & fractional CFO firm (OnlineJobs.ph listing)": {
+  "score_delta": {
+   "budget": -4
+  },
+  "note": "Head of Growth review: Upwork client, so budget is probably below the $12k floor and bidding costs Connects (spend, so it needs founder approval). Use for pilots/testimonials only."
+ }
+}
