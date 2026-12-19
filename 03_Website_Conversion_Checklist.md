@@ -1,11 +1,47 @@
 # TRUMAN website: sales-readiness and conversion checklist
 
-**Status: NOT AUDITED LIVE.** This session's network blocks `truman.tufayelhossain.com` and `tufayelhossain.com`, so I couldn't load either page. **[Certain]**
-What I *could* verify: **neither domain shows up in web search results** for the domain name, the brand + founder, or the founder's name + "performance marketing". **[Certain]** for the queries run on 19 Dec 2026.
+## LIVE AUDIT RESULTS (19 Dec 2026, ~9:30 AM BST)
 
-So this is a **test-it-yourself checklist**, ordered by how badly each item would cost you a deal. It takes about 45 minutes. Tick each item and fix the 🔴 ones before the first outreach email goes out on Monday.
+**The uncomfortable answer: don't send cold outreach that links to truman.tufayelhossain.com until five things are fixed.** In its current state the site would cost you the deals the outreach creates. Everything below was checked on the live HTML and a mobile render (iPhone 13 emulation). **[Certain]** unless marked otherwise.
 
-To have me run the live audit: allow `truman.tufayelhossain.com` and `tufayelhossain.com` in this environment's network settings (I've requested this on a card) and ask again.
+### 🔴 Found: deal-killers on the TRUMAN site
+| # | Finding | Evidence | Fix (time) |
+|---|---|---|---|
+| A | **The contact email is a placeholder: `hello@truman.example`.** The `.example` domain can't receive mail, so the footer "Email" link and probably "Send a brief" go nowhere | `mailto:hello@truman.example` in the page source | Set up `hello@` on a real domain and replace every mailto (15 min + domain setup) |
+| B | **The "Truman-made work" gallery and "the Truman team" are 28 random stock photos from picsum.photos** (a placeholder image service). Anyone who looks closely sees filler, not work | 28 `picsum.photos/seed/truman-N` image URLs | Remove the gallery until you have real work, or replace it with 2–3 honest proof pieces (see bottom of this file). Show the founder's real photo (1–2 h) |
+| C | **LinkedIn, Instagram, Privacy Policy and Terms links are dead (`href="#"`)** | 4 links with `href="#"` | Link the real LinkedIn (`linkedin.com/in/tufayel-hossain`, which the portfolio already uses); publish privacy + terms or remove them (30 min) |
+| D | **No booking link and no form. The only working contact is WhatsApp to a +880 number.** For US/UK/EU founders, WhatsApp-only reads as a freelancer, not a studio | `wa.me/8801603480838` is the only live contact | Add your existing Calendly (`calendly.com/tufayelhossain20/30min`, already on the portfolio) as the primary CTA. Keep WhatsApp as an option for Gulf/South Asia (15 min) |
+| E | **No founder and no credentials anywhere on TRUMAN.** No name, no $5.2M / 111-brand track record, no link to the portfolio. That credibility exists, on tufayelhossain.com, and the TRUMAN site doesn't use it | Page text has no founder name or metric | Add a founder block: photo, name, "Before TRUMAN: 111 brands, $5.2M+ in managed spend at Eskimi/Roigen", link to the portfolio (1 h). Check employer confidentiality first |
+
+### 🟠 Found: high-impact issues
+| # | Finding | Fix |
+|---|---|---|
+| F | **The positioning leads with engineering, and growth comes last.** Services run product strategy → brand → UX → dev → AI → *growth & performance (6th)*. Your strongest proof is paid media. The portfolio says "Truman is all of it under one roof: strategy, media, creative, tracking, reporting", which contradicts the TRUMAN site's product-studio framing | Pick one story. Recommended: "We build the product and the engine that sells it": growth first, build second |
+| G | **No analytics on TRUMAN** (no GA4/GTM/Clarity), so you can't see whether outreach recipients visit. The portfolio already has GA4 + Clarity | Copy the portfolio's GA4 + Clarity tags; add events on WhatsApp/booking/email clicks |
+| H | **No Open Graph tags, no canonical, no sitemap (404)**, so links shared on LinkedIn/email show no preview image or title | Add OG title/description/image, canonical, and `sitemap.xml`; submit to Google Search Console |
+| I | **Decorative claims that read as fake if someone looks closely:** the terminal block shows "tests passed 48/48", "accessibility AA", "next call ..... thursday" | Fine as a style device, but avoid anything that looks like a fabricated result |
+| J | **The name collides in search** ("Truman" means Harry Truman, The Truman Show…) and the site isn't indexed for the brand + founder | Title tag: "TRUMAN by Tufayel Hossain: Product & Growth Studio"; get indexed |
+
+### ✅ Found: what's working
+- Pricing is visible and clear ("from $6k / month", "from $12k / project"); the two ways to work ("Launch" / "Grow") make sense.
+- Mobile layout: no horizontal scroll at 390px. The page loaded in ~1.7s in emulation (a rough read, not a Core Web Vitals measurement).
+- The copy is distinctive and human ("Scope before spend", "Plain talk, every week").
+- The portfolio (tufayelhossain.com) is in far better shape: canonical, OG tags, GA4 + Clarity, Calendly, real LinkedIn/GitHub links, 6 blog posts and the "111 brands, $5.2M+" credential.
+
+### ⚠️ Portfolio caution
+tufayelhossain.com has a **"Brands & clients"** section and lists Eskimi/Roigen roles. **[Likely]** fine as personal experience, but make sure brand names you worked on as an employee are allowed to be shown, and are never presented as *TRUMAN's* clients.
+
+### Recommended immediate sequence (about half a day)
+1. Fix A (email) and D (booking): nobody can contact you properly today.
+2. Remove the picsum gallery (B) and add the founder block (E).
+3. Fix the dead links (C), add analytics (G) and OG/sitemap (H).
+4. Only then start sending the outreach in file 05. Until the fixes are live, link to tufayelhossain.com instead of the TRUMAN site.
+
+---
+
+## Original checklist (still valid for the remaining items)
+
+The items below were written before the live audit. Items 1–10 are now largely answered by the table above.
 
 ---
 

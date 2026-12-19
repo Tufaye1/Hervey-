@@ -2,7 +2,9 @@
 
 Your first paying customer probably won't come from the cold list. **[Likely]** TRUMAN and the founder don't show up in web search at all, and there are no public case studies, so a $12k cold ask to a stranger starts with zero trust. The fastest money is in four places: people who already know you, agencies that need white-label capacity, the one RFP with a stated budget (Wiki Education), and a low-risk $2,500 paid audit as the way in. Everything below follows from that.
 
-The second uncomfortable fact is timing. **[Certain]** 23 Dec – 4 Jan is dead time for US/UK/EU buyers, so send the top-10 messages on **Mon 21 – Tue 22 Dec** or hold them for **5–6 Jan**.
+**Live site audit (done 9:30 AM after you allowed the domains):** the TRUMAN site's contact email is a placeholder (`hello@truman.example`), the "work" gallery is 28 random stock photos, the LinkedIn/Privacy/Terms links are dead, and there's no booking link or founder name. **Fix those before any outreach links to it.** Until then, link to tufayelhossain.com, which is in good shape. Details and fixes are in file 03.
+
+The third uncomfortable fact is timing. **[Certain]** 23 Dec – 4 Jan is dead time for US/UK/EU buyers, so send the top-10 messages on **Mon 21 – Tue 22 Dec** or hold them for **5–6 Jan**.
 
 ---
 
@@ -66,19 +68,19 @@ Segment mix: hiring/launching AI & SaaS 34 · recently funded 27 · DTC 19 · wh
 
 1. **Approve or edit pilot pricing.** The $2,500 audit, $1,500–3,000 agency test project and $2,000 automation audit are recommendations, not commitments. (File 02)
 2. **Employment-contract check.** Look for non-solicit or side-business clauses before contacting anyone tied to a current or former employer.
-3. **Allow your domains in this environment** (`truman.tufayelhossain.com`, `tufayelhossain.com`) so I can audit the live site. I've requested it; the card needs your click.
+3. **Fix the five TRUMAN site blockers** (placeholder email, stock-photo gallery, dead links, no booking link, no founder block), or decide to point outreach at tufayelhossain.com for now. The outreach drafts sign off with the TRUMAN URL: swap it if the site isn't fixed by Monday.
 4. **Bid or skip the Wiki Education RFP.** It's the biggest single deal, but it needs real brand case studies to win.
 5. **Upwork Connects / any paid tool.** I didn't spend anything. Bidding on the Upwork white-label posts in the sheet costs Connects.
 
 ## Today's five actions (in order)
-1. Run the 🔴 website checklist (file 03), especially indexing, the contact form and a booking link. ~2 hours.
+1. Fix site blockers A–E in file 03 (real email, remove picsum gallery, real links, Calendly CTA, founder block). About half a day.
 2. Submit the 16VC Studio form (draft answers in file 05). 10 minutes.
 3. Email Colleen McCoy for the Wiki Education pre-bid call (draft in file 05).
 4. Build your warm list of 40–60 people and send the first 20 messages Monday (template in file 05).
 5. On Monday 21 Dec, send the top-10 outreach at the time-zone slots in file 04.
 
 ## Blockers I hit
-- **Network:** this session can't open your sites, company websites, LinkedIn, Reddit, HN, YC, Product Hunt or Crunchbase. Research ran through web search only. The website audit is therefore a checklist for you to run, not a live audit.
+- **Network:** this session can't open company websites, LinkedIn, Reddit, HN, YC, Product Hunt or Crunchbase, so lead research ran through web search only. Your two domains were allowed at 9:30 AM, and the live audit of them is in file 03.
 - **Search quota:** a shared hourly cap limited each research pass to roughly 35–45 searches.
 - **Connectors:** HubSpot, Slack, Notion and similar failed to connect (network policy), so no CRM records or Slack drafts were created. Gmail wasn't available as a tool, so drafts live in file 05 and in the sheet, not in your inbox.
 - **No messages were sent**, per your brief.
